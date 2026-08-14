@@ -135,7 +135,7 @@ Fact table : It will have the data about the transactions
 - Following Good practices of data modeling is must. 
 - In this project, we have followed Snowflake data modeling method.
 
-<img src="Resources/Data_model.png" class="center">
+<img src="./Data_model.png" class="center">
 
 ### Dashboard designing
 
@@ -156,21 +156,21 @@ In Home view, all the views button will be available. User will land on specific
 
 ## Overall Report
 
-<img src="Resources/Home.png" class="center">
+<img src="./Home.png" class="center">
 
 ## Finance View
-<img src="Resources/Finance View.png" class="center">
+<img src="./Finance%20View.png" class="center">
 
 ## Sales View
 
-<img src="Resources/Sales View.png" class="center">
+<img src="./Sales%20View.png" class="center">
 ## Marketing View
 
-<img src="Resources/Marketing View.png" class="center">
+<img src="./Marketing%20View.png" class="center">
 
 ## Supply chain View
 
-<img src="Resources/Supply Chain View.png" class="center">
+<img src="./Supply%20Chain%20View.png" class="center">
 
 
 
